@@ -1,8 +1,8 @@
 // Problem: 103076E - Death Star
 // Contest: 103076
-// Language: C++20 (GCC 13-64) | Time: 234 ms | Memory: 20400 KB
+// Language: C++20 (GCC 13-64) | Time: 234 ms | Memory: 20300 KB
 // Problem Link: https://codeforces.com/gym/103076/problem/E
-// Submission: https://codeforces.com/gym/103076/submission/400536423
+// Submission: https://codeforces.com/gym/103076/submission/400650995
 
 #include <bits/stdc++.h>
 
